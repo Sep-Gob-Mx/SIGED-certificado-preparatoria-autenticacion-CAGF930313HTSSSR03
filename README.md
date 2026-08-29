@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CAGF930313HTSSSR03
+CAGF930313HTSSSR03
